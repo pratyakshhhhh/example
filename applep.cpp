@@ -2,7 +2,9 @@
 
 int main() {
     std::cout << "Hello\n";
+    std::cout << "hi\n";
     return 0;
+
 }
 
 
